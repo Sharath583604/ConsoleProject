@@ -5,7 +5,6 @@ public class Account {
 	private String accnum;
 	private String accname;
 	private String email;
-	
 	private long phone;
 	private String pass;
 	private double initialbalance;
